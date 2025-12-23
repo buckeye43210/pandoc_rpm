@@ -1,0 +1,7 @@
+
+---
+- semver: 3.8.3
+  date: 2025-12-22
+  packager: Rick Holbert <rholbert@gmail.com>
+  changes:
+    - note: Built Pandoc 3.8.3 RPM

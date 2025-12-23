@@ -1,0 +1,29 @@
+---
+name: pandoc
+arch: x86_64
+platform: linux
+version: 3.8.3
+version_schema: none
+release: 1
+maintainer: "John MacFarlane <jgm@berkeley.edu>"
+vendor: pandoc.org
+homepage: https://pandoc.org
+license: GPL-2.0-or-later
+description: |
+  Universal markup converter
+
+contents:
+  - src: bin/pandoc
+    dst: /usr/bin/pandoc
+    file_info:
+      mode: 0755
+
+  # Man page (compressed for standard packaging)
+  - src: share/man/man1/pandoc.1.bz2
+    dst: /usr/share/man/man1/pandoc.1.bz2
+    type: doc
+
+changelog: "changelog.yaml"
+
+rpm:
+  compression: zstd
